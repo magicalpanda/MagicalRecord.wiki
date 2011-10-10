@@ -8,4 +8,4 @@ About MagicalRecord
 
 ***
 
-[Apps using MagicalRecord](wiki/AppsUsingMagicalRecord)
+[Apps using MagicalRecord](https://github.com/magicalpanda/MagicalRecord/wiki/Apps-using-MagicalRecord)
