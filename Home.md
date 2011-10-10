@@ -5,4 +5,7 @@ About MagicalRecord
 * Getting Started with MagicalRecord
 * MagicalRecord usage patterns
 
-# Apps using MagicalRecord
+
+***
+
+[Apps using MagicalRecord](AppsUsingMagicalRecord)
