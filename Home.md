@@ -8,4 +8,4 @@ About MagicalRecord
 
 ***
 
-[Apps using MagicalRecord](AppsUsingMagicalRecord)
+[Apps using MagicalRecord](wiki/AppsUsingMagicalRecord)
