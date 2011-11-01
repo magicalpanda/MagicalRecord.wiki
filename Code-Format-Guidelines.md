@@ -1,5 +1,10 @@
 Please format all code submissions using the example provided here
 
+    @implementation NSManagedObject (MagicalRecord)
+
+    @synthesize myGreatProperty = _myGreatProperty;
+    @synthesize moreUsefulInfo = _moreUsefulInfo;
+
     - (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
     {
          if (name == nil) return;
@@ -7,13 +12,15 @@ Please format all code submissions using the example provided here
          NSArray *results = [self findAllByAttribute:@"name" withValue:name inContext:context];
          [results enumerateObjectsUsingBlock:^(id obj, NSUInteger index, BOOL *stop){
 
-             *stop = (index > ([results count] / 2));
+             self.moreUsefulInfo = [obj calculateSomethingBasedOn:index];
+             *stop = (index > ([results count] / 2)); 
 
          }];
     
          return context;
     }
 
+    @end
 
 ***
 
@@ -30,5 +37,13 @@ Please format all code submissions using the example provided here
 * Explicitly specify conditionals
 * use dot notation where appropriate
  * NEVER use dot notation if a method is NOT defined as a property
+* Use autoreleased objects in local scope before manually using retain/release/autorelease explicitly.
+* In dealloc, use self.property = nil; rather than the long form ([_property release], _property = nil;), to clear your ivars
+ * (This will be controversial. Doing this will make you find bugs faster, rather than silently ignoring them)
+* When @synthesize-ing properties, all properties go on separate lines.
+ * always prefix synthesized ivars with a _.
+* Use camelCase for properties, ivars, etc
 
-The general code principle to follow: Code will be maintained longer than it's written, write it clean and clear while still being concise and not complex.
+***
+
+The general code principle to follow: Code will be read more often than it's written, therefore code should be clear, easy to read, follow and understand. Clarity over complexity and neat tricks.
