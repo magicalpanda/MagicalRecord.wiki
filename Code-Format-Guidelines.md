@@ -1,9 +1,16 @@
 Please format all code submissions using the example provided here
 
-    @implementation NSManagedObject (MagicalRecord)
+    @implementation MRHelper
 
     @synthesize myGreatProperty = _myGreatProperty;
     @synthesize moreUsefulInfo = _moreUsefulInfo;
+
+    - (void) dealloc
+    {
+         self.myGreatProperty = nil;
+         self.moreUsefulInfo = nil;
+         [super dealloc];
+    }
 
     - (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
     {
