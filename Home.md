@@ -4,7 +4,7 @@ About MagicalRecord
 
 * Getting Started with MagicalRecord
 * MagicalRecord usage patterns
-
+* [Data Import](https://github.com/magicalpanda/MagicalRecord/wiki/Data-Import)
 
 ***
 
