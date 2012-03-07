@@ -5,3 +5,5 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
 
 [Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
+
+[Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
