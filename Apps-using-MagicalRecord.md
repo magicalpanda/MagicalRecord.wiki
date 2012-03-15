@@ -4,6 +4,8 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 
 [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
 
+[Kids Week](http://itunes.com/apps/novitura/kidsweek) - iPad week planner for toddlers and pre-schoolers
+
 [Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
 
 [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
