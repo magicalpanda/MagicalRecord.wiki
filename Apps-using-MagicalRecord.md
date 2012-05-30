@@ -9,3 +9,5 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 [Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
 
 [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
+
+[Pocket Share Pro](http://itunes.apple.com/us/app/pocket-share-pro/id507450248?mt=8)
