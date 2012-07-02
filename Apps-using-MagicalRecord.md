@@ -20,4 +20,4 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 
 [SalaryBook - Timetracker](http://itunes.apple.com/be/app/salarybook-time-sheet-pay/id395508282?mt=8)
 
-[Image2Talk](http://image2talkapp.com/)
+[Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
