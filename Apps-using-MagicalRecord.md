@@ -21,3 +21,5 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 [SalaryBook - Timetracker](http://itunes.apple.com/be/app/salarybook-time-sheet-pay/id395508282?mt=8)
 
 [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
+
+[Proelia 2](http://itunes.apple.com/us/app/proelia-2/id515732997?mt=12) - Pen and paper RPG encounter tracker
