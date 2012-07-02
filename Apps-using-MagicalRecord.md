@@ -23,3 +23,5 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
 
 [Proelia 2](http://itunes.apple.com/us/app/proelia-2/id515732997?mt=12) - Pen and paper RPG encounter tracker
+
+[The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
