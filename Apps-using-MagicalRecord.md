@@ -8,6 +8,8 @@ Add your app, with a link to the app on the iTunes or Mac AppStore.
 
 [Gipis](http://itunes.apple.com/us/app/gipis/id509471329?mt=8)
 
+[Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
+
 [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
 
 [Launch Center Pro](http://launchcenterapp.com)
