@@ -1,12 +1,8 @@
 Add your app, with a link to the app on the iTunes or Mac AppStore.
 
-BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
+[BadPlastic](http://www.pixelespressoapps.com/badplastic)
 
 [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
-
-[Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
-
-[Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
 
 [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
 
@@ -22,6 +18,8 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 
 [Phonographic](http://itunes.apple.com/us/app/phonographic/id532092418?mt=8)
 
+[Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
+
 [Pocket Share Pro](http://itunes.apple.com/us/app/pocket-share-pro/id507450248?mt=8)
 
 [Proelia 2](http://itunes.apple.com/us/app/proelia-2/id515732997?mt=12) - Pen and paper RPG encounter tracker
@@ -34,3 +32,4 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 
 [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
 
+[Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
