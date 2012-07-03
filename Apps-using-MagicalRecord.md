@@ -27,3 +27,5 @@ BadPlastic [Home Page](http://www.pixelespressoapps.com/badplastic)
 [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
 
 [Phonographic](http://itunes.apple.com/us/app/phonographic/id532092418?mt=8)
+
+[OzTV for iPad] (http://itunes.apple.com/au/app/oztv-for-ipad-tv-guide/id438013577?mt=8) - Australia's TV Guide for iPad.
