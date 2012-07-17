@@ -35,3 +35,5 @@ Add your app, with a link to the app on the iTunes or Mac AppStore.
 [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
 
 [Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
+
+[信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
