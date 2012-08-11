@@ -2,7 +2,7 @@ About MagicalRecord
 
 # Guide
 
-* Getting Started with MagicalRecord
+* [Getting Started with MagicalRecord](https://github.com/magicalpanda/MagicalRecord/wiki/Getting-Started-with-MagicalRecord)
 * MagicalRecord usage patterns
 * [Data Import](https://github.com/magicalpanda/MagicalRecord/wiki/Data-Import)
 
