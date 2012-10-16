@@ -32,6 +32,8 @@ Add your app, with a link to the app on the iTunes or Mac AppStore.
 
 [Timer](http://appcubby.com/timer/)
 
+[Trakr - Quantified Self Goal Tracking](https://itunes.apple.com/us/app/trakr-quantified-self-goal/id503411063?mt=8)
+
 [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
 
 [Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
