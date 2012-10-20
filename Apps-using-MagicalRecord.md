@@ -10,6 +10,8 @@ Add your app, with a link to the app on the iTunes or Mac AppStore.
 
 [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
 
+[iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
+
 [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
 
 [Launch Center Pro](http://launchcenterapp.com)
