@@ -43,3 +43,5 @@ Add your app, with a link to the app on the iTunes or Mac AppStore.
 [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
 
 [Keep Mail](http://itunes.apple.com/en/app/id517907004?mt=8)
+
+[Belly](https://itunes.apple.com/us/app/belly/id445221346?mt=8) - Loyalty platform for SMBs. 
