@@ -1,3 +1,3 @@
 * Saving
 * Finding entities
-* Accessing entities across threads
+* [Accessing entities across threads](wiki/Accessing-Entities-Across-Threads)
