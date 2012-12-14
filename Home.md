@@ -3,7 +3,7 @@ About MagicalRecord
 # Guide
 
 * [Getting Started with MagicalRecord](wiki/Getting-Started-with-MagicalRecord)
-* [MagicalRecord Usage Patterns](wiki/Usage Patterns)
+* [MagicalRecord Usage Patterns](wiki/Usage-Patterns)
 * [Data Import](wiki/Data-Import)
 
 ***
