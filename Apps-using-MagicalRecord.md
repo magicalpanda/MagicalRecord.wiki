@@ -1,47 +1,25 @@
-Add your app, with a link to the app on the iTunes or Mac AppStore.
+The following apps use MagicalRecord to tame Core Data. Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
 
-[BadPlastic](http://www.pixelespressoapps.com/badplastic)
-
-[Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
-
-[Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
-
-[Gipis](http://itunes.apple.com/us/app/gipis/id509471329?mt=8)
-
-[Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
-
-[iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
-
-[Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
-
-[Launch Center Pro](http://launchcenterapp.com)
-
-[London Bus Countdown](http://itunes.apple.com/gb/app/london-bus-countdown/id509918142?ls=1&mt=8)
-
-[OzTV for iPad] (http://itunes.apple.com/au/app/oztv-for-ipad-tv-guide/id438013577?mt=8) - Australia's TV Guide for iPad.
-
-[Phonographic](http://itunes.apple.com/us/app/phonographic/id532092418?mt=8)
-
-[Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
-
-[Pocket Share Pro](http://itunes.apple.com/us/app/pocket-share-pro/id507450248?mt=8)
-
-[Proelia 2](http://itunes.apple.com/us/app/proelia-2/id515732997?mt=12) - Pen and paper RPG encounter tracker
-
-[SUP](http://itunes.apple.com/us/app/sup/id530799836?ls=1&mt=8) - SUP/Surf gear marketplace (http://www.gosupgear.com)
-
-[SalaryBook - Timetracker](http://itunes.apple.com/be/app/salarybook-time-sheet-pay/id395508282?mt=8)
-
-[Timer](http://appcubby.com/timer/)
-
-[Trakr - Quantified Self Goal Tracking](https://itunes.apple.com/us/app/trakr-quantified-self-goal/id503411063?mt=8)
-
-[The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
-
-[Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
-
-[信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
-
-[Keep Mail](http://itunes.apple.com/en/app/id517907004?mt=8)
-
-[Belly](https://itunes.apple.com/us/app/belly/id445221346?mt=8) - Loyalty platform for SMBs. 
+* [BadPlastic](http://www.pixelespressoapps.com/badplastic)
+* [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
+* [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
+* [Gipis](http://itunes.apple.com/us/app/gipis/id509471329?mt=8)
+* [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
+* [iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
+* [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
+* [Launch Center Pro](http://launchcenterapp.com)
+* [London Bus Countdown](http://itunes.apple.com/gb/app/london-bus-countdown/id509918142?ls=1&mt=8)
+* [OzTV for iPad] (http://itunes.apple.com/au/app/oztv-for-ipad-tv-guide/id438013577?mt=8) - Australia's TV Guide for iPad.
+* [Phonographic](http://itunes.apple.com/us/app/phonographic/id532092418?mt=8)
+* [Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
+* [Pocket Share Pro](http://itunes.apple.com/us/app/pocket-share-pro/id507450248?mt=8)
+* [Proelia 2](http://itunes.apple.com/us/app/proelia-2/id515732997?mt=12) - Pen and paper RPG encounter tracker
+* [SUP](http://itunes.apple.com/us/app/sup/id530799836?ls=1&mt=8) - SUP/Surf gear marketplace (http://www.gosupgear.com)
+* [SalaryBook - Timetracker](http://itunes.apple.com/be/app/salarybook-time-sheet-pay/id395508282?mt=8)
+* [Timer](http://appcubby.com/timer/)
+* [Trakr - Quantified Self Goal Tracking](https://itunes.apple.com/us/app/trakr-quantified-self-goal/id503411063?mt=8)
+* [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
+* [Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
+* [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
+* [Keep Mail](http://itunes.apple.com/en/app/id517907004?mt=8)
+* [Belly](https://itunes.apple.com/us/app/belly/id445221346?mt=8) - Loyalty platform for SMBs.
