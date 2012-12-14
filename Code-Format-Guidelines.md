@@ -1,35 +1,34 @@
 Please format all code submissions using the example provided here
 
 ```objective-c
-    @implementation MRHelper
+@implementation MRHelper
 
-    @synthesize myGreatProperty = _myGreatProperty;
-    @synthesize moreUsefulInfo = _moreUsefulInfo;
+@synthesize myGreatProperty = _myGreatProperty;
+@synthesize moreUsefulInfo = _moreUsefulInfo;
 
-    - (void) dealloc;
-    {
-         self.myGreatProperty = nil;
-         self.moreUsefulInfo = nil;
-         [super dealloc];
-    }
+- (void) dealloc;
+{
+     self.myGreatProperty = nil;
+     self.moreUsefulInfo = nil;
+     [super dealloc];
+}
 
-    - (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context;
-    {
-         if (name == nil) return;
+- (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context;
+{
+     if (name == nil) return;
 
-         NSArray *results = [self findAllByAttribute:@"name" withValue:name inContext:context];
-         [results enumerateObjectsUsingBlock:^(id obj, NSUInteger index, BOOL *stop){
+     NSArray *results = [self findAllByAttribute:@"name" withValue:name inContext:context];
+     [results enumerateObjectsUsingBlock:^(id obj, NSUInteger index, BOOL *stop){
 
-             self.moreUsefulInfo = [obj calculateSomethingBasedOn:index];
-             *stop = (index > ([results count] / 2)); 
+         self.moreUsefulInfo = [obj calculateSomethingBasedOn:index];
+         *stop = (index > ([results count] / 2));
 
-         }];
-    
-         return context;
-    }
+     }];
 
-    @end
+     return context;
+}
 
+@end
 ```
 
 * Method definition should have a space:
