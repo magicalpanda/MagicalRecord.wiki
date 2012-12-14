@@ -1,18 +1,19 @@
 Please format all code submissions using the example provided here
 
+```objective-c
     @implementation MRHelper
 
     @synthesize myGreatProperty = _myGreatProperty;
     @synthesize moreUsefulInfo = _moreUsefulInfo;
 
-    - (void) dealloc
+    - (void) dealloc;
     {
          self.myGreatProperty = nil;
          self.moreUsefulInfo = nil;
          [super dealloc];
     }
 
-    - (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
+    - (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context;
     {
          if (name == nil) return;
 
@@ -29,7 +30,7 @@ Please format all code submissions using the example provided here
 
     @end
 
-***
+```
 
 * Method definition should have a space:
  * after the method type (+ or -)
@@ -50,6 +51,7 @@ Please format all code submissions using the example provided here
 * When @synthesize-ing properties, all properties go on separate lines.
  * always prefix synthesized ivars with a _.
 * Use camelCase for properties, ivars, etc
+* Method declarations should always end in a semicolon
 
 ***
 
