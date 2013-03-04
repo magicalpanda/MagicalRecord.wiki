@@ -1,6 +1,7 @@
 The following apps use MagicalRecord to tame Core Data. Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
 
 * [BadPlastic](http://www.pixelespressoapps.com/badplastic)
+* [Comments.app](http://commentsapp.co) — Native Mac App to manage your WordPress comments.
 * [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
 * [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
 * [Gipis](http://itunes.apple.com/us/app/gipis/id509471329?mt=8)
