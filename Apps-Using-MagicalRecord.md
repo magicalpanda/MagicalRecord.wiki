@@ -5,6 +5,7 @@ The following apps use MagicalRecord to tame Core Data. Feel free to add the nam
 * [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
 * [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
 * [Gipis](http://itunes.apple.com/us/app/gipis/id509471329?mt=8)
+* [GoComics](http://appstore.com/gocomics) — Official app for Calvin & Hobbes, Dilbert, Garfield, Peanuts, and more.
 * [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
 * [iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
 * [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
