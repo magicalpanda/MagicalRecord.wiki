@@ -2,6 +2,7 @@ The following apps use MagicalRecord to tame Core Data. Feel free to add the nam
 
 * [Audition - Show your talent!](http://bit.ly/audition_ios)
 * [BadPlastic](http://www.pixelespressoapps.com/badplastic)
+* [Classic Note](http://www.digitalworlds-ent.com/classicnote) - Simple note taking with a classic Mac style.
 * [Comments.app](http://commentsapp.co) — Native Mac App to manage your WordPress comments.
 * [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
 * [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
