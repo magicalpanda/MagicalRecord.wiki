@@ -1,9 +1,18 @@
+### Using CocoaPods
+
+The easiest way to integrate MagicalRecord in your project is to use [CocoaPods](http://cocoapods.org/) and add the [MagicalRecord pod](https://github.com/CocoaPods/Specs/tree/master/MagicalRecord) by simply adding `pod "MagicalRecord"` into your `Podfile`.
+
+### Manually
+
+If you don't want to use CocoaPods, you may alternatively add MagicalRecord to your project manually instead:
+
 1. Add MagicalRecord as a git submodule
- * cd basefolder   <where .git is>
- * git submodule add https://github.com/magicalpanda/MagicalRecord.git myApp/vendor/MagicalRecord
- * git commit -m "Adding MagicalRecord submodule"
+ * `cd basefolder`   <where .git is>
+ * `git submodule add https://github.com/magicalpanda/MagicalRecord.git myApp/vendor/MagicalRecord`
+ * `git commit -m "Adding MagicalRecord submodule"`
 
 2. Add MagicalRecord to the App in Xcode
  * File -> Add files to "myApp"...
- * Navigate to myApp/vendor/MagicalRecord/MagicalRecord
+ * Navigate to `myApp/vendor/MagicalRecord/MagicalRecord`
  * Uncheck "Copy items into destination group's folder"
+
