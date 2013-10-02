@@ -18,6 +18,7 @@ The following apps use MagicalRecord to tame Core Data. Feel free to add the nam
 * [Phonographic](http://itunes.apple.com/us/app/phonographic/id532092418?mt=8)
 * [Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
 * [Pocket Share Pro](http://itunes.apple.com/us/app/pocket-share-pro/id507450248?mt=8)
+* [Pomo Do](https://itunes.apple.com/app/id533469911?mt=8) - A powerful time management tool using Pomodoro
 * [Proelia 2](http://itunes.apple.com/us/app/proelia-2/id515732997?mt=12) - Pen and paper RPG encounter tracker
 * [SUP](http://itunes.apple.com/us/app/sup/id530799836?ls=1&mt=8) - SUP/Surf gear marketplace (http://www.gosupgear.com)
 * [SalaryBook - Timetracker](http://itunes.apple.com/be/app/salarybook-time-sheet-pay/id395508282?mt=8)
