@@ -25,6 +25,7 @@ The following apps use MagicalRecord to tame Core Data. Feel free to add the nam
 * [SalaryBook - Timetracker](http://itunes.apple.com/be/app/salarybook-time-sheet-pay/id395508282?mt=8)
 * [Timer](http://appcubby.com/timer/)
 * [Trakr - Quantified Self Goal Tracking](https://itunes.apple.com/us/app/trakr-quantified-self-goal/id503411063?mt=8)
+* [TripLogger](https://itunes.apple.com/US/app/id783567608?mt=8) - Powerful trip & mileage tracking
 * [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
 * [Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
 * [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
