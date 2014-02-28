@@ -11,8 +11,9 @@ The following apps use MagicalRecord to tame Core Data. Feel free to add the nam
 * [GoComics](http://appstore.com/gocomics) — Official app for Calvin & Hobbes, Dilbert, Garfield, Peanuts, and more.
 * [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
 * [iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
+* [iPaganini](https://itunes.apple.com/en/app/ipaganini/id586053174?mt=8) - Cool iPhone app for sharing and reckoning expenses with your friends in trips, events..
 * [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
-* [InDigestion](http://indigestionapp.com) - Protein info, peptide mapping and more for iOS.
+* [InDigestion](http://indigestionapp.com) - Protein info, peptide mapping and more foro iOS.
 * [Launch Center Pro](http://launchcenterapp.com)
 * [London Bus Countdown](http://itunes.apple.com/gb/app/london-bus-countdown/id509918142?ls=1&mt=8)
 * [MUDRammer - A Modern MUD Client for iPhone and iPad](https://itunes.apple.com/us/app/mudrammer-a-modern-mud-client/id597157072?mt=8)
