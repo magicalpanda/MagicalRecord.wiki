@@ -16,3 +16,16 @@ If you don't want to use CocoaPods, you may alternatively add MagicalRecord to y
  * Navigate to `myApp/vendor/MagicalRecord/MagicalRecord`
  * Uncheck "Copy items into destination group's folder"
 
+
+### Additional
+
+ If you'll be using the shorthand notation, make sure to add `pod "MagicalRecord/Shorthand"` into your `Podfile` instead. After that, just add:
+
+```objective-c
+#ifdef __OBJC__
+  ....
+  #define MR_SHORTHAND
+  #import <CoreData+MagicalRecord.h>
+#endif
+```
+To your `.pch` file.
