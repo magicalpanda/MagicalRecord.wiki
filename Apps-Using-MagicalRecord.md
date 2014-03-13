@@ -36,3 +36,4 @@ The following apps use MagicalRecord to tame Core Data. Feel free to add the nam
 * [وصفة (Wasfapp)](https://itunes.apple.com/us/app/wsft/id662474036?mt=8)
 * [SalesCoach](https://itunes.apple.com/us/app/salescoach/id694932544?mt=8)
 * [Tudo Gostoso Receitas](http://itunes.apple.com/br/app/nzn/id577891381?mt=8)
+* [InboxRuler](www.inboxruler.com) - Manage your inbox with automated rules running in the background all from your iPhone
