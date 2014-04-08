@@ -1,4 +1,5 @@
-> We're working on updating these documents — thanks for your patience! For the moment, please refer to [Importing Data Made Easy](http://www.cimgf.com/2012/05/29/importing-data-made-easy/) at [Cocoa Is My Girlfriend](http://www.cimgf.com/).
+> We're working on updating this documentation — thanks for your patience. 
+> For the moment, please refer to [Importing Data Made Easy](http://www.cimgf.com/2012/05/29/importing-data-made-easy/) at [Cocoa Is My Girlfriend](http://www.cimgf.com/).
 > 
 > <cite>MagicalRecord Team</cite>
 
