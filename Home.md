@@ -1,10 +1,8 @@
-About MagicalRecord
+# MagicalRecord Guide
 
-# Guide
-
-* [Getting Started with MagicalRecord](wiki/Getting-Started-with-MagicalRecord)
-* [MagicalRecord Usage Patterns](wiki/Usage-Patterns)
-* [Data Import](wiki/Data-Import)
+* [Getting Started](wiki/Getting-Started)
+* [Usage Patterns](wiki/Usage-Patterns)
+* [Importing Data](wiki/Importing-Data)
 
 ***
 
