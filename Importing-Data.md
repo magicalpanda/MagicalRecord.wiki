@@ -1,8 +1,7 @@
-[[General Tips]]
+> We're working on updating these documents — thanks for your patience! For the moment, please refer to [Importing Data Made Easy](http://www.cimgf.com/2012/05/29/importing-data-made-easy/) at [Cocoa Is My Girlfriend](http://www.cimgf.com/).
+> 
+> <cite>MagicalRecord Team</cite>
 
-Pending, some docs on how to use data import
-
-For the time being, see the blog post here: [http://www.cimgf.com/2012/05/29/importing-data-made-easy/](http://www.cimgf.com/2012/05/29/importing-data-made-easy/)
 
 ## Best Practice
 
