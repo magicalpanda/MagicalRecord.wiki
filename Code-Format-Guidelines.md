@@ -9,7 +9,7 @@ Please format all code submissions using the example provided below:
 ```objective-c
 @implementation MRHelper
 
-- (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context;
+- (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
 {
      if (name == nil) return;
 
@@ -29,8 +29,9 @@ Please format all code submissions using the example provided below:
 @end
 ```
 
-* Always add a space after the method type in a method definition , i.e. `- (void)myMethod;` or `+ (void)myMethod;`
-* Always add a space after the parameter's type in a method definition, i.e. `(MyClass *)`
+* Always add a space after the method type (instance or class) in method definitions, i.e. `- (void) myMethod` or `+ (void) myMethod`
+* Always add a space after the method's return type in method definitions
+* Always add a space after parameter types in method definitions, i.e. `(MyClass *)`
 * Always put curly braces on their own line
 * Always align opening and closing curly braces
 * Always use braces in your control statements (i.e. `if`, `for`, `while`, etc), with the following exceptions:
