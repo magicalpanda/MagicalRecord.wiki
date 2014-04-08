@@ -6,6 +6,6 @@
 
 There's also a growing list of [apps that use MagicalRecord](wiki/Apps-Using-MagicalRecord).
 
-## Contributing
+## Contributing to MagicalRecord
 
 * [Code Format Guidelines](wiki/Code-Format-Guidelines)
