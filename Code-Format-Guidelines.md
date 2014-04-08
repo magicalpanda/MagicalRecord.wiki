@@ -2,30 +2,9 @@ The general code principle we follow is:
 
 _Code will be read more often than it's written, therefore code should be easy to read, easy to follow and easy understand. Always favour clarity over complexity or neat tricks._
 
-Please format all code submissions using the example provided below:
+## Rules
 
-```objective-c
-@implementation MRHelper
-
-- (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
-{
-     if (name == nil) return;
-
-     NSArray *results = [self findAllByAttribute:@"name" withValue:name inContext:context];
-
-     [results enumerateObjectsUsingBlock:^(id obj, NSUInteger index, BOOL *stop){
-
-         self.moreUsefulInfo = [obj calculateSomethingBasedOn:index];
-         self.someUsefulIndex = @(index);
-         *stop = (index > ([results count] / 2));
-
-     }];
-
-     return context;
-}
-
-@end
-```
+All code contributed to the project should follow these rules:
 
 * Always add a space after the method type (instance or class) in method definitions, i.e. `- (void) myMethod` or `+ (void) myMethod`
 * Always add a space after the method's return type in method definitions
@@ -49,3 +28,28 @@ Please format all code submissions using the example provided below:
     * Don't include `@synthesize` statements
     * Use subscripting to access and set array and dictionary values
     * Use `@(23)` to create `NSNumber` instances from scalar types
+
+## Example 
+
+```objective-c
+@implementation MRHelper
+
+- (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
+{
+     if (name == nil) return;
+
+     NSArray *results = [self findAllByAttribute:@"name" withValue:name inContext:context];
+
+     [results enumerateObjectsUsingBlock:^(id obj, NSUInteger index, BOOL *stop){
+
+         self.moreUsefulInfo = [obj calculateSomethingBasedOn:index];
+         self.someUsefulIndex = @(index);
+         *stop = (index > ([results count] / 2));
+
+     }];
+
+     return context;
+}
+
+@end
+```
