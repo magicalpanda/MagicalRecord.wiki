@@ -1,4 +1,4 @@
-Add MagicalRecord to your project is simple. Just choose whichever method you're most comfortable with and follow the instructions below.
+**Adding MagicalRecord to your project is simple**: Just choose whichever method you're most comfortable with and follow the instructions below.
 
 ## Using CocoaPods
 
