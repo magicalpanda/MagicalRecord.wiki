@@ -1,8 +1,6 @@
 The general code principle we follow is: 
 
-### Code will be read more often than it's written, therefore code should be clear, easy to read, follow and understand. 
-
-### Clarity over complexity and neat tricks.
+_Code will be read more often than it's written, therefore code should be clear, easy to read, follow and understand. Clarity over complexity and neat tricks._
 
 Please format all code submissions using the example provided below:
 
