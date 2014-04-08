@@ -59,6 +59,16 @@ All of the stacks below use SQLite-backed persistent stores (NSSQLiteStoreType).
 
 **InMemoryMagicalRecordStack** provides an in-memory persistent store. In-memory stacks are great for running import processes, or for use in your tests.
 
+### Creating a new NSManagedObjectContext from a Stack
+
+One of the stack's key responsibilities is vending new instances of NSManagedObjectContext. You can create a new instance of an NSManagedObjectContext from any stack using the following method:
+
+    MagicalRecordStack *stack = ...;
+    NSManagedObjectContext *savingContext = [stack newConfinementConext];
+
+This confinement context will automatically be prepared for merging changes to the context within the stack itself. This is important when performing background operations against a stack as you don't want to mix threads and contexts incorrectly.
+
+
 
 ## Deprecations
 
