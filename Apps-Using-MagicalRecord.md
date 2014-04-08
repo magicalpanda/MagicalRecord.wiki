@@ -1,7 +1,5 @@
 The following apps use MagicalRecord to tame Core Data. 
 
-Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
-
 * [Audition - Show your talent!](http://bit.ly/audition_ios)
 * [BadPlastic](http://www.pixelespressoapps.com/badplastic)
 * [Belly](https://itunes.apple.com/us/app/belly/id445221346?mt=8) - Loyalty platform for SMBs.
@@ -39,3 +37,5 @@ Feel free to add the names of any of your own apps use MagicalRecord, along with
 * [iPaganini](https://itunes.apple.com/en/app/ipaganini/id586053174?mt=8) - Cool iPhone app for sharing and reckoning expenses with your friends in trips, events..
 * [وصفة (Wasfapp)](https://itunes.apple.com/us/app/wsft/id662474036?mt=8)
 * [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
+
+Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
