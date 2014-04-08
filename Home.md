@@ -1,4 +1,4 @@
-# MagicalRecord Guide
+## MagicalRecord Guide
 
 * [Getting Started](wiki/Getting-Started)
 * [Usage Patterns](wiki/Usage-Patterns)
@@ -6,6 +6,6 @@
 
 There's also a growing list of [apps that use MagicalRecord](wiki/Apps-Using-MagicalRecord).
 
-# Contributing
+## Contributing
 
 * [Code Format Guidelines](wiki/Code-Format-Guidelines)
