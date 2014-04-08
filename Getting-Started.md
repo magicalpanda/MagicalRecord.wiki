@@ -1,0 +1,46 @@
+# Getting Started
+
+## Using CocoaPods
+
+The easiest way to integrate MagicalRecord in your project is to use [CocoaPods](http://cocoapods.org/):
+ 
+1. Add the following line to your `Podfile`:
+
+    ````ruby
+    pod "MagicalRecord"
+    ````
+
+2. In your project directory, run `pod update`
+3. You should now be able to add `#import <MagicalRecord/CoreData+MagicalRecord.h>` to any of your target's source files and begin using MagicalRecord!
+
+## Using an Xcode subproject
+
+1. Add MagicalRecord to your project as a Git submodule:
+
+    ````
+    $ cd MyXcodeProjectFolder
+    $ git submodule add https://github.com/magicalpanda/MagicalRecord.git Vendor/MagicalRecord
+    $ git commit -m "Add MagicalRecord submodule"
+    ````
+2. Drag `Vendor/MagicalRecord/MagicalRecord.xcproj` into your existing Xcode project
+3. Navigate to your project's settings, then select the target you wish to add MagicalRecord to
+4. Navigate to **Build Phases** and expand the **Link Binary With Libraries** section
+5. Click the **+** and find the version of MagicalRecord appropriate to your target's platform (`libMagicalRecord-iOS.a` for iOS, `libMagicalRecord-OSX.dylib` for OS X)
+6. Navigate to **Build Settings**, then search for **Header Search Paths** and double-click it to edit
+7. Add a new item using **+**: `"$(SRCROOT)/Vendor/MagicalRecord/MagicalRecord"` and ensure that it is set to *recursive*
+8. You should now be able to add `#import "CoreData+MagicalRecord.h"` to any of your target's source files and begin using MagicalRecord!
+
+## Manually from source
+
+If you don't want to use CocoaPods or use an Xcode subproject, you can add MagicalRecord to your project very simply:
+
+1. Add MagicalRecord to your project as a Git submodule
+
+    ````
+    $ cd MyXcodeProjectFolder
+    $ git submodule add https://github.com/magicalpanda/MagicalRecord.git Vendor/MagicalRecord
+    $ git commit -m "Add MagicalRecord submodule"
+    ````
+2. Drag `Vendor/MagicalRecord/MagicalRecord` into your Xcode project, and ensure that you add it to the targets that you wish to use it with.
+3. You should now be able to add `#import "CoreData+MagicalRecord.h"` to any of your target's source files and begin using MagicalRecord!
+
