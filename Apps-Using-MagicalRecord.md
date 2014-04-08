@@ -1,19 +1,22 @@
-The following apps use MagicalRecord to tame Core Data. Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
+The following apps use MagicalRecord to tame Core Data. 
+
+Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
 
 * [Audition - Show your talent!](http://bit.ly/audition_ios)
 * [BadPlastic](http://www.pixelespressoapps.com/badplastic)
+* [Belly](https://itunes.apple.com/us/app/belly/id445221346?mt=8) - Loyalty platform for SMBs.
 * [Canopy Medical Translator](https://itunes.apple.com/us/app/canopy-medical-translator/id792808936?ls=1&mt=8)
 * [Classic Note](http://www.digitalworlds-ent.com/classicnote) - Simple note taking with a classic Mac style.
+* [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
 * [Comments.app](http://commentsapp.co) — Native Mac App to manage your WordPress comments.
 * [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
-* [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
 * [Gipis](http://itunes.apple.com/us/app/gipis/id509471329?mt=8)
 * [GoComics](http://appstore.com/gocomics) — Official app for Calvin & Hobbes, Dilbert, Garfield, Peanuts, and more.
 * [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
-* [iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
-* [iPaganini](https://itunes.apple.com/en/app/ipaganini/id586053174?mt=8) - Cool iPhone app for sharing and reckoning expenses with your friends in trips, events..
 * [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
 * [InDigestion](http://indigestionapp.com) - Protein info, peptide mapping and more foro iOS.
+* [InboxRuler](www.inboxruler.com) - Manage your inbox with automated rules running in the background all from your iPhone
+* [Keep Mail](http://itunes.apple.com/en/app/id517907004?mt=8)
 * [Launch Center Pro](http://launchcenterapp.com)
 * [London Bus Countdown](http://itunes.apple.com/gb/app/london-bus-countdown/id509918142?ls=1&mt=8)
 * [MUDRammer - A Modern MUD Client for iPhone and iPad](https://itunes.apple.com/us/app/mudrammer-a-modern-mud-client/id597157072?mt=8)
@@ -25,15 +28,14 @@ The following apps use MagicalRecord to tame Core Data. Feel free to add the nam
 * [Proelia 2](http://itunes.apple.com/us/app/proelia-2/id515732997?mt=12) - Pen and paper RPG encounter tracker
 * [SUP](http://itunes.apple.com/us/app/sup/id530799836?ls=1&mt=8) - SUP/Surf gear marketplace (http://www.gosupgear.com)
 * [SalaryBook - Timetracker](http://itunes.apple.com/be/app/salarybook-time-sheet-pay/id395508282?mt=8)
+* [SalesCoach](https://itunes.apple.com/us/app/salescoach/id694932544?mt=8)
+* [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
 * [Timer](http://appcubby.com/timer/)
 * [Trakr - Quantified Self Goal Tracking](https://itunes.apple.com/us/app/trakr-quantified-self-goal/id503411063?mt=8)
 * [TripLogger](https://itunes.apple.com/US/app/id783567608?mt=8) - Powerful trip & mileage tracking
-* [The Desiring God App](http://itunes.apple.com/us/app/the-desiring-god-app/id463863589?mt=8)
-* [Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
-* [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
-* [Keep Mail](http://itunes.apple.com/en/app/id517907004?mt=8)
-* [Belly](https://itunes.apple.com/us/app/belly/id445221346?mt=8) - Loyalty platform for SMBs.
-* [وصفة (Wasfapp)](https://itunes.apple.com/us/app/wsft/id662474036?mt=8)
-* [SalesCoach](https://itunes.apple.com/us/app/salescoach/id694932544?mt=8)
 * [Tudo Gostoso Receitas](http://itunes.apple.com/br/app/nzn/id577891381?mt=8)
-* [InboxRuler](www.inboxruler.com) - Manage your inbox with automated rules running in the background all from your iPhone
+* [Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
+* [iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
+* [iPaganini](https://itunes.apple.com/en/app/ipaganini/id586053174?mt=8) - Cool iPhone app for sharing and reckoning expenses with your friends in trips, events..
+* [وصفة (Wasfapp)](https://itunes.apple.com/us/app/wsft/id662474036?mt=8)
+* [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
