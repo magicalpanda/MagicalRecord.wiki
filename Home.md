@@ -8,4 +8,4 @@ There's also a growing list of [apps that use MagicalRecord](wiki/Apps-Using-Mag
 
 ## Contributing to MagicalRecord
 
-* [Code Format Guidelines](wiki/Code-Format-Guidelines)
+* [Coding Conventions](wiki/Coding-Conventions)
