@@ -1,6 +1,4 @@
-## Setting up the Core Data Stack
-
-To get started, first, import the header file *MagicalRecord.h* in your project's pch file. This will allow a global include of all the required headers.
+To get started, import the `MagicalRecord.h` header file in your project's pch file. This will allow a global include of all the required headers.
 
 If you're using CocoaPods or MagicalRecord.framework, your import should look like:
 
