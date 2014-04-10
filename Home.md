@@ -1,6 +1,9 @@
 ## MagicalRecord Guide
 
+* [Installation](wiki/Installation)
 * [Getting Started](wiki/Getting-Started)
+* [Fetching Entities](wiki/Fetching-Entities)
+* [Saving](wiki/Saving)
 * [Usage Patterns](wiki/Usage-Patterns)
 * [Importing Data](wiki/Importing-Data)
 
