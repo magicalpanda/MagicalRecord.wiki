@@ -12,6 +12,7 @@ There's also a growing list of [apps that use MagicalRecord](wiki/Apps-Using-Mag
 
 ## Contributing to MagicalRecord
 
+- [Contribution Guidelines](wiki/Contribution-Guidelines)
 - [Coding Conventions](wiki/Coding-Conventions)
 
 ## Older Documentation
