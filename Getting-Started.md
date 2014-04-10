@@ -1,3 +1,5 @@
+> This document is being revised for MagicalRecord 2.3.0, and may contain information that is out of date. Please refer to the MagicalRecord's headers if anything here doesn't make sense.
+
 To get started, import the `MagicalRecord.h` header file in your project's pch file. This will allow a global include of all the required headers.
 
 If you're using CocoaPods or MagicalRecord.framework, your import should look like:
