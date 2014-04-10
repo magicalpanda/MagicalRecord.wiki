@@ -6,7 +6,7 @@
 * [Saving](wiki/Saving)
 * [Usage Patterns](wiki/Usage-Patterns)
 * [Importing Data](wiki/Importing-Data)
-* [Logging and Troubleshooting](wiki/Logging-and-Troubleshooting)
+* [Logging](wiki/Logging)
 
 There's also a growing list of [apps that use MagicalRecord](wiki/Apps-Using-MagicalRecord).
 
