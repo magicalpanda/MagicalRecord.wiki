@@ -3,6 +3,7 @@ The following apps use MagicalRecord to tame Core Data.
 * [Audition - Show your talent!](http://bit.ly/audition_ios)
 * [BadPlastic](http://www.pixelespressoapps.com/badplastic)
 * [Belly](https://itunes.apple.com/us/app/belly/id445221346?mt=8) - Loyalty platform for SMBs.
+* [Beluga](http://getbeluga.com) ([App Store](https://itunes.apple.com/us/app/beluga-shared-tasks./id836830314?mt=8)) - Making shared tasks simple.
 * [Canopy Medical Translator](https://itunes.apple.com/us/app/canopy-medical-translator/id792808936?ls=1&mt=8)
 * [Classic Note](http://www.digitalworlds-ent.com/classicnote) - Simple note taking with a classic Mac style.
 * [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
