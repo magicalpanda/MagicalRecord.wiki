@@ -14,6 +14,9 @@
 - [Contribution Guidelines](wiki/Contribution-Guidelines)
 - [Coding Conventions](wiki/Coding-Conventions)
 
+## Work in progress
+
+- [Upgrading to MagicalRecord 2.3](wiki/Upgrading-to-MagicalRecord-2.3)
 
 ## Older Documentation
 - [Changes to saving in MagicalRecord 2.1](wiki/Changes-to-saving-in-MagicalRecord-2.1)
