@@ -1,4 +1,4 @@
-## `entityName` is no longer called on your entity subclasses
+## MR_entityName is now MR_nameOfEntity
 
 In earlier releases of MagicalRecord, we provided `+ MR_entityName` to retrieve the name of an entity from it's class:
 
