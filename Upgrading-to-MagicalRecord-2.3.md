@@ -4,7 +4,7 @@ With a couple of noted exceptions, your app should still build and run under Mag
 
 ## Logging
 
-We've replaced our logging with code that's configurable at runtime, rather than requiring project configuration changes. There are more details in our [Logging Guide](wiki/Logging).
+We've replaced our logging with code that's configurable at runtime, rather than requiring project configuration changes. There are more details in our [Logging Guide](Logging).
 
 ### Deprecated methods
 
