@@ -1,4 +1,8 @@
-## MR_entityName is now MR_nameOfEntity
+### Deprecated methods
+
+For the most part, you should just be able to build your app with MagicalRecord 2.3 and Xcode will point out any places you need update your methods to non-deprecated alternatives (it'll even tell you _what_ to replace it with!).
+
+### MR_entityName is now MR_nameOfEntity
 
 In earlier releases of MagicalRecord, we provided `+ MR_entityName` to retrieve the name of an entity from it's class:
 
