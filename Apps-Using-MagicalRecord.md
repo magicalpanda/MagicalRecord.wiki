@@ -11,6 +11,7 @@ The following apps use MagicalRecord to tame Core Data.
 * [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
 * [Gipis](http://itunes.apple.com/us/app/gipis/id509471329?mt=8)
 * [GoComics](http://appstore.com/gocomics) — Official app for Calvin & Hobbes, Dilbert, Garfield, Peanuts, and more.
+* [GPS++](http://www.gpsplusplus.com) — GPS++ tracks outdoor activities and navigates from point to point and is a free app with additional ‘Packs’ (In-App-Purchases). GPS++ is for everybody who likes to be off the road and wants to be on track in one app where everything comes together.
 * [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
 * [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
 * [InDigestion](http://indigestionapp.com) - Protein info, peptide mapping and more foro iOS.
