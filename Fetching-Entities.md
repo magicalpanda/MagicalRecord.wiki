@@ -19,23 +19,27 @@ NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName" ascending:YES];
 Or, to return the results sorted by multiple properties:
 
 ```objective-c
-NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName,FirstName" ascending:YES];
+NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName,FirstName" 
+                                         ascending:YES];
 ```
 
 Or, to return the results sorted by multiple properties with different attributes (these will default to whatever you set them to):
 
 ```objective-c
-NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName:NO,FirstName" ascending:YES];
+NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName:NO,FirstName"
+                                         ascending:YES];
 
 // OR
 
-NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName,FirstName:YES" ascending:NO];
+NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName,FirstName:YES"
+                                         ascending:NO];
 ```
 
 If you have a unique way of retrieving a single object from your data store (such as via an identifier), you can use the following method:
 
 ```objective-c
-Person *person = [Person MR_findFirstByAttribute:@"FirstName" withValue:@"Forrest"];
+Person *person = [Person MR_findFirstByAttribute:@"FirstName"
+                                       withValue:@"Forrest"];
 ```
 
 #### Advanced Finding
@@ -92,9 +96,15 @@ There are also complementary methods which return `NSUInteger` rather than `NSNu
 #### Aggregate Operations
 
 ```objective-c
-NSInteger totalFat = [[CTFoodDiaryEntry MR_aggregateOperation:@"sum:" onAttribute:@"fatCalories" withPredicate:predicate] integerValue];
-NSInteger fattest  = [[CTFoodDiaryEntry MR_aggregateOperation:@"max:" onAttribute:@"fatCalories" withPredicate:predicate] integerValue];
-NSArray *caloriesByMonth = [CTFoodDiaryEntry MR_aggregateOperation:@"sum:" onAttribute:@"fatCalories" withPredicate:predicate groupBy:@"month"];
+NSInteger totalFat = [[CTFoodDiaryEntry MR_aggregateOperation:@"sum:" 
+                                                  onAttribute:@"fatCalories" 
+                                                withPredicate:predicate] integerValue];
+NSInteger fattest  = [[CTFoodDiaryEntry MR_aggregateOperation:@"max:" 
+                                                  onAttribute:@"fatCalories" 
+                                                withPredicate:predicate] integerValue];
+NSArray *caloriesByMonth = [CTFoodDiaryEntry MR_aggregateOperation:@"sum:" 
+                                                       onAttribute:@"fatCalories" 
+                                                     withPredicate:predicate groupBy:@"month"];
 ```
 
 #### Finding from a different context
@@ -104,7 +114,9 @@ All find, fetch, and request methods have an inContext: method parameter
 ```objective-c
 NSArray *peopleFromAnotherContext = [Person MR_findAllInContext:someOtherContext];
 
-Person *personFromContext = [Person MR_findFirstByAttribute:@"lastName" withValue:@"Gump" inContext:someOtherContext];
+Person *personFromContext = [Person MR_findFirstByAttribute:@"lastName" 
+                                                  withValue:@"Gump" 
+                                                  inContext:someOtherContext];
 
 NSUInteger count = [Person MR_numberOfEntitiesWithContext:someOtherContext];
 ```
