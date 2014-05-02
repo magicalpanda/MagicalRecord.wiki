@@ -1,13 +1,13 @@
 **MagicalRecord Guide**
-- [Installation](wiki/Installation)
-- [Getting Started](wiki/Getting-Started)
-- [Fetching Entities](wiki/Fetching-Entities)
-- [Saving](wiki/Saving)
-- [Usage Patterns](wiki/Usage-Patterns)
-- [Importing Data](wiki/Importing-Data)
-- [Logging](wiki/Logging)
-- [Apps that use MagicalRecord](wiki/Apps-Using-MagicalRecord)
+- [Installation](Installation)
+- [Getting Started](Getting-Started)
+- [Fetching Entities](Fetching-Entities)
+- [Saving](Saving)
+- [Usage Patterns](Usage-Patterns)
+- [Importing Data](Importing-Data)
+- [Logging](Logging)
+- [Apps that use MagicalRecord](Apps-Using-MagicalRecord)
 
 **Contributing to MagicalRecord**
-- [Contribution Guidelines](wiki/Contribution-Guidelines)
-- [Coding Conventions](wiki/Coding-Conventions)
+- [Contribution Guidelines](Contribution-Guidelines)
+- [Coding Conventions](Coding-Conventions)
