@@ -137,25 +137,25 @@ Person *myPerson = [Person MR_createEntityInContext:otherContext];
 
 ## Deleting Entities
 
-To delete a single entity:
+To delete a single entity in the default context:
 
 ```objective-c
 [myPerson MR_deleteEntity];
 ```
 
-or, to delete the entity from a specific context:
+To delete the entity from a specific context:
 
 ```objective-c
 [myPerson MR_deleteEntityInContext:otherContext];
 ```
 
-There is no delete *All Entities* or *truncate* operation in core data, so one is provided for you with Active Record for Core Data:
+To truncate all entities from the default context:
 
 ```objective-c
 [Person MR_truncateAll];
 ```
 
-or, to truncate all entities in a specific context:
+To truncate all entities in a specific context:
 
 ```objective-c
 [Person MR_truncateAllInContext:otherContext];
