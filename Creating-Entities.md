@@ -1,5 +1,3 @@
-## Creating new Entities
-
 To create and insert a new instance of an Entity in the default context, you can use:
 
 ```objective-c
