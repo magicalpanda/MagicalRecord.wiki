@@ -100,15 +100,18 @@ There are also complementary methods which return `NSUInteger` rather than `NSNu
 #### Aggregate Operations
 
 ```objective-c
-NSInteger totalFat = [[CTFoodDiaryEntry MR_aggregateOperation:@"sum:" 
-                                                  onAttribute:@"fatCalories" 
-                                                withPredicate:predicate] integerValue];
-NSInteger fattest  = [[CTFoodDiaryEntry MR_aggregateOperation:@"max:" 
-                                                  onAttribute:@"fatCalories" 
-                                                withPredicate:predicate] integerValue];
+NSNumber *totalCalories = [CTFoodDiaryEntry MR_aggregateOperation:@"sum:" 
+                                                      onAttribute:@"calories" 
+                                                    withPredicate:predicate];
+
+NSNumber *mostCalories  = [CTFoodDiaryEntry MR_aggregateOperation:@"max:" 
+                                                      onAttribute:@"calories" 
+                                                    withPredicate:predicate];
+
 NSArray *caloriesByMonth = [CTFoodDiaryEntry MR_aggregateOperation:@"sum:" 
-                                                       onAttribute:@"fatCalories" 
-                                                     withPredicate:predicate groupBy:@"month"];
+                                                       onAttribute:@"calories" 
+                                                     withPredicate:predicate
+                                                           groupBy:@"month"];
 ```
 
 #### Finding entities in a specific context
