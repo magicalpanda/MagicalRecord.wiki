@@ -1,16 +1,16 @@
-MagicalRecord has logging built in to most of it's interactions with Core Data. When errors occur during fetching or saving data, these errors are captured and (if enabled) logged to the console.
+MagicalRecord has logging built in to most of it's interactions with Core Data. When errors occur during fetching or saving data, these errors are captured and (if you've enabled them) logged to the console.
 
-Logging can be configured by calling `[MagicalRecord setLogLevel:…];` using one of the predefined logging levels:
+Logging can be configured by calling `[MagicalRecord setLoggingMask:…];` using one of the predefined logging masks:
 
-- `MagicalRecordLogLevelOff`
-- `MagicalRecordLogLevelFatal`
-- `MagicalRecordLogLevelError`
-- `MagicalRecordLogLevelWarn`
-- `MagicalRecordLogLevelInfo`
-- `MagicalRecordLogLevelVerbose`
+- **MagicalRecordLogMaskOff**: Don't log anything
+- **MagicalRecordLoggingMaskFatal**: Log all fatal messages
+- **MagicalRecordLoggingMaskError**: Log all errors and fatal messages
+- **MagicalRecordLoggingMaskWarn**: Log warnings, errors and fatal messages
+- **MagicalRecordLoggingMaskInfo**: Log informative, warning and error messages
+- **MagicalRecordLoggingMaskVerbose**: Log verbose diagnostic, informative, warning and error messages
 
-The logging level defaults to `MagicalRecordLogLevelWarn`. 
+The logging level defaults to `MagicalRecordLoggingMaskWarn`. 
 
 ## Disabling Logs
 
-Setting the log level to `MagicalRecordLogLevelOff` completely disables MagicalRecord's logging.
+Setting the logging mask to **MagicalRecordLogMaskOff** completely disables MagicalRecord's logging.
