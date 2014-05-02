@@ -2,6 +2,7 @@
 
 - [Installation](wiki/Installation)
 - [Getting Started](wiki/Getting-Started)
+- [Working with Managed Object Contexts](Working-with-Managed-Object-Contexts)
 - [Creating Entities](wiki/Creating-Entities)
 - [Deleting Entities](wiki/Deleting-Entities)
 - [Fetching Entities](wiki/Fetching-Entities)
