@@ -1,6 +1,7 @@
 **MagicalRecord Guide**
 - [Installation](Installation)
 - [Getting Started](Getting-Started)
+- [Working with Managed Object Contexts](Working-with-Managed-Object-Contexts)
 - [Creating Entities](Creating-Entities)
 - [Deleting Entities](Deleting-Entities)
 - [Fetching Entities](Fetching-Entities)
