@@ -4,26 +4,27 @@
 
 Most methods in MagicalRecord return an `NSArray` of results.
 
-Say you have an Entity called "Person", related to a Department (as seen in various Apple Core Data documentation). To get all of the Person entities from your Persistent Store, use the following method:
+As an example, if you have an entity named *Person* related to a *Department* entity (as seen in many of Apple's Core Data examples), you can retrieve all of the *Person* entities from your persistent store using the following method:
 
 ```objective-c
 NSArray *people = [Person MR_findAll];
 ```
 
-Or, to return the results sorted by a property:
+To return the same entities sorted by a specific attribute:
 
 ```objective-c
-NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName" ascending:YES];
+NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName" 
+                                         ascending:YES];
 ```
 
-Or, to return the results sorted by multiple properties:
+To return the entities sorted by multiple attributes:
 
 ```objective-c
 NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName,FirstName" 
                                          ascending:YES];
 ```
 
-Or, to return the results sorted by multiple properties with different attributes (these will default to whatever you set them to):
+To return the results sorted by multiple attributes with different values. If you don't provide a value for any attribute, it will default to whatever you've set in your model:
 
 ```objective-c
 NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName:NO,FirstName"
@@ -35,7 +36,7 @@ NSArray *peopleSorted = [Person MR_findAllSortedBy:@"LastName,FirstName:YES"
                                          ascending:NO];
 ```
 
-If you have a unique way of retrieving a single object from your data store (such as via an identifier), you can use the following method:
+If you have a unique way of retrieving a single object from your data store (such as an identifier attribute), you can use the following method:
 
 ```objective-c
 Person *person = [Person MR_findFirstByAttribute:@"FirstName"
@@ -44,7 +45,7 @@ Person *person = [Person MR_findFirstByAttribute:@"FirstName"
 
 #### Advanced Finding
 
-If you want to be more specific with your search, you can send in a predicate:
+If you want to be more specific with your search, you can use a predicate:
 
 ```objective-c
 NSPredicate *peopleFilter = [NSPredicate predicateWithFormat:@"Department IN %@", @[dept1, dept2]];
@@ -58,7 +59,7 @@ NSPredicate *peopleFilter = [NSPredicate predicateWithFormat:@"Department IN %@"
 NSFetchRequest *people = [Person MR_requestAllWithPredicate:peopleFilter];
 ```
 
-For each of these single line calls, the full stack of NSFetchRequest, NSSortDescriptors and a simple default error handling scheme (ie. logging to the console) is created.
+For each of these single line calls, an `NSFetchRequest` and `NSSortDescriptor`s for any sorting criteria  are created.
 
 #### Customizing the Request
 
@@ -74,7 +75,7 @@ NSArray *people = [Person MR_executeFetchRequest:peopleRequest];
 
 #### Find the number of entities
 
-You can also perform a count of all entities of a specific type in your Persistent Store:
+You can also perform a count of all entities of a specific type in your persistent store:
 
 ```objective-c
 NSNumber *count = [Person MR_numberOfEntities];
@@ -107,9 +108,9 @@ NSArray *caloriesByMonth = [CTFoodDiaryEntry MR_aggregateOperation:@"sum:"
                                                      withPredicate:predicate groupBy:@"month"];
 ```
 
-#### Finding from a different context
+#### Finding entities in a specific context
 
-All find, fetch, and request methods have an inContext: method parameter
+All find, fetch, and request methods have an `inContext:` method parameter that allows you to specify which managed object context you'd like to query:
 
 ```objective-c
 NSArray *peopleFromAnotherContext = [Person MR_findAllInContext:someOtherContext];
@@ -123,13 +124,13 @@ NSUInteger count = [Person MR_numberOfEntitiesWithContext:someOtherContext];
 
 ## Creating new Entities
 
-When you need to create a new instance of an Entity, use:
+To create and insert a new instance of an Entity in the default context, you can use:
 
 ```objective-c
 Person *myPerson = [Person MR_createEntity];
 ```
 
-or, to specify which context the entity is inserted into:
+To create and insert an entity into specific context:
 
 ```objective-c
 Person *myPerson = [Person MR_createEntityInContext:otherContext];
