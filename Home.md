@@ -2,6 +2,8 @@
 
 - [Installation](wiki/Installation)
 - [Getting Started](wiki/Getting-Started)
+- [Creating Entities](wiki/Creating-Entities)
+- [Deleting Entities](wiki/Deleting-Entities)
 - [Fetching Entities](wiki/Fetching-Entities)
 - [Saving](wiki/Saving)
 - [Usage Patterns](wiki/Usage-Patterns)
