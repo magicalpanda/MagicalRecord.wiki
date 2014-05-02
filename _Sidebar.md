@@ -1,6 +1,8 @@
 **MagicalRecord Guide**
 - [Installation](Installation)
 - [Getting Started](Getting-Started)
+- [Creating Entities](Creating-Entities)
+- [Deleting Entities](Deleting-Entities)
 - [Fetching Entities](Fetching-Entities)
 - [Saving](Saving)
 - [Usage Patterns](Usage-Patterns)
