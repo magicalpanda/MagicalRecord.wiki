@@ -89,10 +89,13 @@ NSNumber *count = [Person MR_numberOfEntitiesWithPredicate:...];
 
 There are also complementary methods which return `NSUInteger` rather than `NSNumber` instances:
 
-* `MR_countOfEntities`
-* `MR_countOfEntitiesWithContext:(NSManagedObjectContext *)context`
-* `MR_countOfEntitiesWithPredicate:(NSPredicate *)predicate`
-* `MR_countOfEntitiesWithPredicate:(NSPredicate *)predicatecontext inContext:(NSManagedObjectContext *)`
+```objective-c
++ (NSUInteger) MR_countOfEntities;
++ (NSUInteger) MR_countOfEntitiesWithContext:(NSManagedObjectContext *)context;
++ (NSUInteger) MR_countOfEntitiesWithPredicate:(NSPredicate *)searchFilter;
++ (NSUInteger) MR_countOfEntitiesWithPredicate:(NSPredicate *)searchFilter 
+                                     inContext:(NSManagedObjectContext *)context;
+```
 
 #### Aggregate Operations
 
