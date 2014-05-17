@@ -50,3 +50,19 @@ If you don't want to use CocoaPods or use an Xcode subproject, you can add Magic
 
 > **Note** Please be aware that if you've set Xcode's **Link Frameworks Automatically** to **No** then you may need to add the CoreData.framework to your project on iOS, as UIKit does not include Core Data by default. On OS X, Cocoa includes Core Data.
 
+
+# Shorthand Category Methods
+
+By default, all of the category methods that MagicalRecord provides are prefixed with `MR_`. This is inline with Apple's recommendation not to create unadorned category methods to avoid naming conflicts with their own changes. 
+
+If you're prepared to take the risk, and prefer the shorter method names you can do so by following one of the following paths:
+
+1. If you're using CocoaPods, specify `pod "MagicalRecord/Shorthand"` in place of `pod "MagicalRecord"`
+2. If you're importing MagicalRecord into your project as a subproject, or manually as source add the following line before you first import MagicalRecord into your source code:
+
+     ```
+    #define MR_SHORTHAND 0
+    #import "CoreData+MagicalRecord.h"
+     ```
+
+**Please note that we do not offer support for this feature**. If it doesn't work, please file an issue and we'll fix it when we can.
