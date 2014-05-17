@@ -53,7 +53,7 @@ If you don't want to use CocoaPods or use an Xcode subproject, you can add Magic
 
 # Shorthand Category Methods
 
-By default, all of the category methods that MagicalRecord provides are prefixed with `MR_`. This is inline with Apple's recommendation not to create unadorned category methods to avoid naming conflicts with their own changes. 
+By default, all of the category methods that MagicalRecord provides are prefixed with `MR_`. This is inline with [Apple's recommendation not to create unadorned category methods to avoid naming clashes](https://developer.apple.com/library/mac/documentation/cocoa/conceptual/ProgrammingWithObjectiveC/CustomizingExistingClasses/CustomizingExistingClasses.html#//apple_ref/doc/uid/TP40011210-CH6-SW4). 
 
 If you're prepared to take the risk, and prefer the shorter method names you can do so by following one of the following paths:
 
