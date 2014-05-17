@@ -1,4 +1,4 @@
-# Creating New Contexts
+## Creating New Contexts
 
 A variety of simple class methods are provided to help you create new contexts:
 
@@ -10,7 +10,7 @@ A variety of simple class methods are provided to help you create new contexts:
 | `+ [NSManagedObjectContext MR_newContextWithParent:…]` | NSPrivateQueueConcurrencyType | Allows you to specify the parent context that will be set. |
 | `+ [NSManagedObjectContext MR_newContextWithStoreCoordinator:…]` | NSPrivateQueueConcurrencyType | Allows you to specify the persistent store coordinator for the new context. |
 
-# The Default Context 
+## The Default Context 
 
 When working with Core Data, you will regularly deal with two main objects: `NSManagedObject` and `NSManagedObjectContext`.
 
