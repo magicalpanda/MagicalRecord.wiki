@@ -1,3 +1,5 @@
+## Logging
+
 MagicalRecord has logging built in to most of it's interactions with Core Data. When errors occur during fetching or saving data, these errors are captured and (if you've enabled them) logged to the console.
 
 Logging can be enabled by placing the following preprocessor statement before your first import of `CoreData+MagicalRecord.h`, like so:
@@ -24,7 +26,7 @@ Setting the logging mask to **MagicalRecordLogMaskOff** completely disables Magi
 
 ## CocoaLumberjack
 
-If it's available, MagicalRecord will direct it's logs to CocoaLumberjack. All you need to do is make sure you've imported CocoaLumberjack before you import MagicalRecord, like so:
+If it's available, MagicalRecord will direct it's logs to [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack). All you need to do is make sure you've imported CocoaLumberjack before you import MagicalRecord, like so:
 
 ```objective-c
 #import <CocoaLumberjack/DDLog.h>
