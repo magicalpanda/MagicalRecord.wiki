@@ -1,5 +1,12 @@
 MagicalRecord has logging built in to most of it's interactions with Core Data. When errors occur during fetching or saving data, these errors are captured and (if you've enabled them) logged to the console.
 
+Logging can be enabled by placing the following preprocessor statement before your first import of `CoreData+MagicalRecord.h`, like so:
+
+```objective-c
+#define MR_LOGGING_ENABLED 1
+#import <MagicalRecord/CoreData+MagicalRecord.h>
+```
+
 Logging can be configured by calling `[MagicalRecord setLoggingMask:…];` using one of the predefined logging masks:
 
 - **MagicalRecordLogMaskOff**: Don't log anything
