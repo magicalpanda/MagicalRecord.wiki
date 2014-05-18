@@ -16,8 +16,18 @@ Logging can be configured by calling `[MagicalRecord setLoggingMask:…];` using
 - **MagicalRecordLoggingMaskInfo**: Log informative, warning and error messages
 - **MagicalRecordLoggingMaskVerbose**: Log verbose diagnostic, informative, warning and error messages
 
-The logging level defaults to `MagicalRecordLoggingMaskWarn`. 
+The logging level defaults to `MagicalRecordLoggingMaskWarn`.
 
 ## Disabling Logs
 
 Setting the logging mask to **MagicalRecordLogMaskOff** completely disables MagicalRecord's logging.
+
+## CocoaLumberjack
+
+If it's available, MagicalRecord will direct it's logs to CocoaLumberjack. All you need to do is make sure you've imported CocoaLumberjack before you import MagicalRecord, like so:
+
+```objective-c
+#import <CocoaLumberjack/DDLog.h>
+#define MR_LOGGING_ENABLED 1
+#import <MagicalRecord/CoreData+MagicalRecord.h>
+```
