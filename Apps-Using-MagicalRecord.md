@@ -13,6 +13,7 @@ The following apps use MagicalRecord to tame Core Data.
 * [GoComics](http://appstore.com/gocomics) — Official app for Calvin & Hobbes, Dilbert, Garfield, Peanuts, and more.
 * [GPS++](http://www.gpsplusplus.com) — GPS++ tracks outdoor activities and navigates from point to point and is a free app with additional ‘Packs’ (In-App-Purchases). GPS++ is for everybody who likes to be off the road and wants to be on track in one app where everything comes together.
 * [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
+* [iComics](http://icomics.co) - A DRM-free comic reader for both iPhone and iPad.
 * [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
 * [InDigestion](http://indigestionapp.com) - Protein info, peptide mapping and more foro iOS.
 * [InboxRuler](www.inboxruler.com) - Manage your inbox with automated rules running in the background all from your iPhone
