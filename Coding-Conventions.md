@@ -34,7 +34,7 @@ All code contributed to the project should follow these rules:
 ```objective-c
 @implementation MRHelper
 
-- (id) findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
+- (id)findByName:(NSString *)name inContext:(NSManagedObjectContext *)context
 {
      if (name == nil) return;
 
