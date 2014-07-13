@@ -6,8 +6,8 @@ _Code will be read more often than it's written, therefore code should be easy t
 
 All code contributed to the project should follow these rules:
 
-* Always add a space after the method type (instance or class) in method definitions, i.e. `- (void) myMethod` or `+ (void) myMethod`
-* Always add a space after the method's return type in method definitions
+* Always add a space after the method type (instance or class) in method definitions, i.e. `- (void)myMethod` or `+ (void)myMethod`
+* Always remove any space after the method's return type in method definitions, i.e. `- (NSString *)description`, NOT `- (NSString *) description`
 * Always add a space after parameter types in method definitions, i.e. `(MyClass *)`
 * Always put curly braces on their own line
 * Always align opening and closing curly braces
