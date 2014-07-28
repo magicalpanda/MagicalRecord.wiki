@@ -19,7 +19,7 @@ Data from external sources can be wildly variable in quality and structure, so w
 
 MagicalRecord makes use of the Xcode data modeling tool's "**User Info**" values to allow configuration of import options and mappings possible without having to edit any code.
 
-![Xcode's "User Info" group in the data modeller](http://cl.ly/image/3v1B1T0H1926/datamodeller_userinfogroup.png)
+<img src="http://cl.ly/image/1e333E3W2Y3E/datamodeller_userinfogroup.png" alt="Xcode's 'User Info' group in the data modeller" width="324" height="374" style="margin: 0 auto;" />
 
 > **For reference**: The user info keys and values are held in an NSDictionary that is attached to every entity, attribute and relationship in your data model, and can be accessed via the `userInfo` method on your `NSEntityDescription` instances.
 
