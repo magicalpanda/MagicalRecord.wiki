@@ -22,6 +22,7 @@ The following apps use MagicalRecord to tame Core Data.
 * [London Bus Countdown](http://itunes.apple.com/gb/app/london-bus-countdown/id509918142?ls=1&mt=8)
 * [MUDRammer - A Modern MUD Client for iPhone and iPad](https://itunes.apple.com/us/app/mudrammer-a-modern-mud-client/id597157072?mt=8)
 * [OzTV for iPad] (http://itunes.apple.com/au/app/oztv-for-ipad-tv-guide/id438013577?mt=8) - Australia's TV Guide for iPad.
+* [PanemQuotidianum] (http://hsoienterprises.com/software/panemquotidianum/) - Your Daily Bread for your Daily Life™.
 * [Phonographic](http://itunes.apple.com/us/app/phonographic/id532092418?mt=8)
 * [Pocket Salsa - Mobile Dance Application](http://itunes.apple.com/us/app/pocket-salsa/id371402545?mt=8)
 * [Pocket Share Pro](http://itunes.apple.com/us/app/pocket-share-pro/id507450248?mt=8)
