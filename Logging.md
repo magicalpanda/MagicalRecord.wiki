@@ -1,3 +1,5 @@
+## NB: Logging doesn't work as documented below in 2.3.0 beta3. See #824
+
 MagicalRecord has logging built in to most of its interactions with Core Data. When errors occur during fetching or saving data, these errors are captured and (if you've enabled them) logged to the console.
 
 Logging can be enabled by placing the following preprocessor statement before your first import of `CoreData+MagicalRecord.h`, like so:
