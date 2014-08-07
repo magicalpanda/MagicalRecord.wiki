@@ -24,7 +24,7 @@ Setting the logging mask to **MagicalRecordLogMaskOff** completely disables Magi
 
 ## CocoaLumberjack
 
-If it's available, MagicalRecord will direct it's logs to [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack). All you need to do is make sure you've imported CocoaLumberjack before you import MagicalRecord, like so:
+If it's available, MagicalRecord will direct its logs to [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack). All you need to do is make sure you've imported CocoaLumberjack before you import MagicalRecord, like so:
 
 ```objective-c
 #import <CocoaLumberjack/DDLog.h>
