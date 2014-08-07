@@ -1,26 +1,26 @@
-MagicalRecord has logging built in to most of it's interactions with Core Data. When errors occur during fetching or saving data, these errors are captured and (if you've enabled them) logged to the console.
+MagicalRecord has logging built in to most of its interactions with Core Data. When errors occur during fetching or saving data, these errors are captured and (if you've enabled them) logged to the console.
 
 Logging can be enabled by placing the following preprocessor statement before your first import of `CoreData+MagicalRecord.h`, like so:
 
-```objective-c
+```objc
 #define MR_LOGGING_ENABLED 1
 #import <MagicalRecord/CoreData+MagicalRecord.h>
 ```
 
-Logging can be configured by calling `[MagicalRecord setLoggingMask:…];` using one of the predefined logging masks:
+Logging can be configured by calling `[MagicalRecord setLoggingLevel:…];` using one of the predefined logging levels:
 
-- **MagicalRecordLogMaskOff**: Don't log anything
-- **MagicalRecordLoggingMaskFatal**: Log all fatal messages
-- **MagicalRecordLoggingMaskError**: Log all errors and fatal messages
-- **MagicalRecordLoggingMaskWarn**: Log warnings, errors and fatal messages
-- **MagicalRecordLoggingMaskInfo**: Log informative, warning and error messages
-- **MagicalRecordLoggingMaskVerbose**: Log verbose diagnostic, informative, warning and error messages
+- **MagicalRecordLogLevelOff**: Don't log anything
+- **MagicalRecordLoggingLevelFatal**: Log all fatal messages
+- **MagicalRecordLoggingLevelError**: Log all errors and fatal messages
+- **MagicalRecordLoggingLevelWarn**: Log warnings, errors and fatal messages
+- **MagicalRecordLoggingLevelInfo**: Log informative, warning and error messages
+- **MagicalRecordLoggingLevelVerbose**: Log verbose diagnostic, informative, warning and error messages
 
-The logging level defaults to `MagicalRecordLoggingMaskWarn`.
+The logging level defaults to `MagicalRecordLoggingLevelWarn`.
 
 ## Disabling Logs
 
-Setting the logging mask to **MagicalRecordLogMaskOff** completely disables MagicalRecord's logging.
+Setting the logging level to **MagicalRecordLogLevelOff** completely disables MagicalRecord's logging.
 
 ## CocoaLumberjack
 
