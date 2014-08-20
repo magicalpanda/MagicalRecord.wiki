@@ -2,7 +2,7 @@ Some users are receiving the following warning when submitting their apps to the
 
 > The app references non-public selectors in ${APP_NAME}: entityName:, insertInManagedObjectContext
 
-**It is safe to ignore this warning — Apple are not rejecting apps that use this selector**.
+**It is safe to ignore this warning — Apple is not rejecting apps that use this selector**.
 
 ### Why is it showing a warning?
 
