@@ -21,6 +21,7 @@ The following apps use MagicalRecord to tame Core Data.
 * [Launch Center Pro](http://launchcenterapp.com)
 * [London Bus Countdown](http://itunes.apple.com/gb/app/london-bus-countdown/id509918142?ls=1&mt=8)
 * [MUDRammer - A Modern MUD Client for iPhone and iPad](https://itunes.apple.com/us/app/mudrammer-a-modern-mud-client/id597157072?mt=8)
+* [Night of the Living Dead (Hypershow)](https://itunes.apple.com/us/app/night-living-dead-hypershow/id849097038?ls=1&mt=8) - An interactive movie, allowing you to tap on characters, props, settings, etc.
 * [OzTV for iPad] (http://itunes.apple.com/au/app/oztv-for-ipad-tv-guide/id438013577?mt=8) - Australia's TV Guide for iPad.
 * [PanemQuotidianum] (http://hsoienterprises.com/software/panemquotidianum/) - Your Daily Bread for your Daily Life™.
 * [Phonographic](http://itunes.apple.com/us/app/phonographic/id532092418?mt=8)
