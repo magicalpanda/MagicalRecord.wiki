@@ -9,6 +9,8 @@ Logging can be enabled by placing the following preprocessor statement before yo
 #import <MagicalRecord/CoreData+MagicalRecord.h>
 ```
 
+Logging can also be enabled by passing `-DMR_LOGGING_ENABLED=1` to `OTHER_CFLAGS` (shown as "Other C Flags" in Xcode's Build Settings). If you have trouble with with the first approach, adding this build setting should work.
+
 Logging can be configured by calling `[MagicalRecord setLoggingLevel:…];` using one of the predefined logging levels:
 
 - **MagicalRecordLogLevelOff**: Don't log anything
