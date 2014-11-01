@@ -14,14 +14,14 @@ Otherwise, if you've added MagicalRecord's source files directly to your project
 #import "MagicalRecord.h"
 ```
 
-Next, somewhere in your app delegate, in either the `- applicationDidFinishLaunching:(UIApplication \*) withOptions:` method, or `-awakeFromNib`, use **one** of the following setup calls with the **MagicalRecord** class:
+Next, somewhere in your app delegate, in either the `- applicationDidFinishLaunching: withOptions:` method, or `-awakeFromNib`, use **one** of the following setup calls with the **MagicalRecord** class:
 
 ```obj-c
-+ (void) setupCoreDataStack;
-+ (void) setupAutoMigratingDefaultCoreDataStack;
-+ (void) setupCoreDataStackWithInMemoryStore;
-+ (void) setupCoreDataStackWithStoreNamed:(NSString *)storeName;
-+ (void) setupCoreDataStackWithAutoMigratingSqliteStoreNamed:(NSString *)storeName;
++ (void)setupCoreDataStack;
++ (void)setupAutoMigratingDefaultCoreDataStack;
++ (void)setupCoreDataStackWithInMemoryStore;
++ (void)setupCoreDataStackWithStoreNamed:(NSString *)storeName;
++ (void)setupCoreDataStackWithAutoMigratingSqliteStoreNamed:(NSString *)storeName;
 ```
 
 Each call instantiates one of each piece of the Core Data stack, and provides getter and setter methods for these instances. These well known instances to MagicalRecord, and are recognized as "defaults".
