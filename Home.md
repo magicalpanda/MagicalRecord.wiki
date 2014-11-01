@@ -23,4 +23,5 @@
 - [Upgrading to MagicalRecord 3.0](Upgrading-to-MagicalRecord-3.0)
 
 ## Older Documentation
+- [Changes to saving in MagicalRecord 2.2](Changes-to-saving-in-MagicalRecord-2.2)
 - [Changes to saving in MagicalRecord 2.1](Changes-to-saving-in-MagicalRecord-2.1)
