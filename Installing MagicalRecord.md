@@ -3,7 +3,7 @@
 ## Using CocoaPods
 
 The easiest way to integrate MagicalRecord in your project is to use [CocoaPods](http://cocoapods.org/):
- 
+
 1. Add the following line to your `Podfile`:
 
     ````ruby
@@ -53,16 +53,13 @@ If you don't want to use CocoaPods or use an Xcode subproject, you can add Magic
 
 # Shorthand Category Methods
 
-By default, all of the category methods that MagicalRecord provides are prefixed with `MR_`. This is inline with [Apple's recommendation not to create unadorned category methods to avoid naming clashes](https://developer.apple.com/library/mac/documentation/cocoa/conceptual/ProgrammingWithObjectiveC/CustomizingExistingClasses/CustomizingExistingClasses.html#//apple_ref/doc/uid/TP40011210-CH6-SW4). 
+By default, all of the category methods that MagicalRecord provides are prefixed with `MR_`. This is inline with [Apple's recommendation not to create unadorned category methods to avoid naming clashes](https://developer.apple.com/library/mac/documentation/cocoa/conceptual/ProgrammingWithObjectiveC/CustomizingExistingClasses/CustomizingExistingClasses.html#//apple_ref/doc/uid/TP40011210-CH6-SW4).
 
-If you're prepared to take the risk, and prefer the shorter method names you can do so by following one of the following paths:
+If you're prepared to take the risk, and prefer the shorter method names you can do so by following setting the **MR_SHORTHAND** variable before the first time you import MagicalRecord's header into your project:
 
-1. If you're using CocoaPods, specify `pod "MagicalRecord/Shorthand"` in place of `pod "MagicalRecord"`
-2. If you're importing MagicalRecord into your project as a subproject, or manually as source add the following line before you first import MagicalRecord into your source code:
+ ```objective-c
+#define MR_SHORTHAND 1
+#import "CoreData+MagicalRecord.h"
+ ```
 
-     ```
-    #define MR_SHORTHAND 0
-    #import "CoreData+MagicalRecord.h"
-     ```
-
-**Please note that we do not offer support for this feature**. If it doesn't work, please file an issue and we'll fix it when we can.
+**Please note that we do not offer support for this feature**. If it doesn't work, [please file an issue](https://github.com/magicalpanda/MagicalRecord/issues/new) and we'll fix it when we can.
