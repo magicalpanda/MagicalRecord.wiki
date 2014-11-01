@@ -12,10 +12,6 @@
 - [Logging](Logging)
 - [Apps that use MagicalRecord](Apps-Using-MagicalRecord)
 
-## Common Questions and Answers
-
-- ["The app references non public selectors" warning](%22The-app-references-non-public-selectors%22-warning)
-
 ## Contributing to MagicalRecord
 
 - [Contribution Guidelines](Contribution-Guidelines)
