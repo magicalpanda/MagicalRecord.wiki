@@ -10,12 +10,16 @@
 - [Usage Patterns](Usage-Patterns)
 - [Importing Data](Importing-Data)
 - [Logging](Logging)
-- [Apps that use MagicalRecord](Apps-Using-MagicalRecord)
 
 ## Contributing to MagicalRecord
 
 - [Contribution Guidelines](Contribution-Guidelines)
 - [Coding Conventions](Coding-Conventions)
+
+## Other Resources
+
+- [Apps that use MagicalRecord](Apps-Using-MagicalRecord)
+- [Other Resources](Other-Resources)
 
 ## Work in progress
 
