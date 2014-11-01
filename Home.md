@@ -6,7 +6,7 @@
 - [Creating Entities](Creating-Entities)
 - [Deleting Entities](Deleting-Entities)
 - [Fetching Entities](Fetching-Entities)
-- [Saving](Saving)
+- [Saving Entities](Saving-Entities)
 - [Usage Patterns](Usage-Patterns)
 - [Importing Data](Importing-Data)
 - [Logging](Logging)
