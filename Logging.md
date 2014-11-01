@@ -2,7 +2,7 @@ MagicalRecord has logging built in to most of its interactions with Core Data. W
 
 Logging can be enabled by placing the following preprocessor statement before your first import of `CoreData+MagicalRecord.h`, like so:
 
-```objc
+```objective-c
 #define MR_LOGGING_ENABLED 1
 #import <MagicalRecord/CoreData+MagicalRecord.h>
 ```
