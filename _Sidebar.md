@@ -16,4 +16,4 @@
 
 **Resources**
 - [Apps that use MagicalRecord](Apps-Using-MagicalRecord)
-- [Other Resources][Other-Resources]
+- [Other Resources](Other-Resources)
