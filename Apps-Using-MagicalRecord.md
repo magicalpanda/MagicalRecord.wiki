@@ -43,5 +43,6 @@ The following apps use MagicalRecord to tame Core Data.
 * [iPaganini](https://itunes.apple.com/en/app/ipaganini/id586053174?mt=8) - Cool iPhone app for sharing and reckoning expenses with your friends in trips, events..
 * [وصفة (Wasfapp)](https://itunes.apple.com/us/app/wsft/id662474036?mt=8)
 * [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
+* [Simple Minutes](https://itunes.apple.com/app/id873922066) - Manage and create meeting minutes 
 
 Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
