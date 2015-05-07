@@ -11,7 +11,7 @@ The easiest way to integrate MagicalRecord in your project is to use [CocoaPods]
     ````
 
 2. In your project directory, run `pod update`
-3. You should now be able to add `#import <MagicalRecord/CoreData+MagicalRecord.h>` to any of your target's source files and begin using MagicalRecord!
+3. You should now be able to add `#import <MagicalRecord/MagicalRecord.h>` to any of your target's source files and begin using MagicalRecord!
 
 ## Using an Xcode subproject
 
@@ -45,6 +45,6 @@ If you don't want to use CocoaPods or use an Xcode subproject, you can add Magic
     $ git commit -m "Add MagicalRecord submodule"
     ````
 2. Drag `Vendor/MagicalRecord/MagicalRecord` into your Xcode project, and ensure that you add it to the targets that you wish to use it with.
-3. You should now be able to add `#import "CoreData+MagicalRecord.h"` to any of your target's source files and begin using MagicalRecord!
+3. You should now be able to add `#import "MagicalRecord.h"` to any of your target's source files and begin using MagicalRecord!
 
 > **Note** Please be aware that if you've set Xcode's **Link Frameworks Automatically** to **No** then you may need to add the CoreData.framework to your project on iOS, as UIKit does not include Core Data by default. On OS X, Cocoa includes Core Data.
