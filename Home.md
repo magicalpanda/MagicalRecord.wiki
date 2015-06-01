@@ -11,6 +11,11 @@
 - [Importing Data](Importing-Data)
 - [Logging](Logging)
 
+## Upgrade Guides
+
+- [Upgrading to MagicalRecord 2.3](Upgrading-to-MagicalRecord-2.3)
+- [Upgrading to MagicalRecord 3.0](Upgrading-to-MagicalRecord-3.0) (this is a work in progress)
+
 ## Contributing to MagicalRecord
 
 - [Contribution Guidelines](Contribution-Guidelines)
@@ -20,11 +25,6 @@
 
 - [Apps that use MagicalRecord](Apps-Using-MagicalRecord)
 - [Other Resources](Other-Resources)
-
-## Work in progress
-
-- [Upgrading to MagicalRecord 2.3](Upgrading-to-MagicalRecord-2.3)
-- [Upgrading to MagicalRecord 3.0](Upgrading-to-MagicalRecord-3.0)
 
 ## Older Documentation
 - [Changes to saving in MagicalRecord 2.2](Changes-to-saving-in-MagicalRecord-2.2)
