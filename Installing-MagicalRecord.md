@@ -47,22 +47,6 @@ Xcode sub-projects allow your project to use and build MagicalRecord as an impli
 
 > **Note** Please be aware that if you've set Xcode's **Link Frameworks Automatically** to **No** then you may need to add the CoreData.framework to your project on iOS, as UIKit does not include Core Data by default. On OS X, Cocoa includes Core Data.
 
-## Manually from source
-
-If you don't want to use CocoaPods or use an Xcode subproject, you can add MagicalRecord's source directly to your project.
-
-1. Add MagicalRecord to your project as a Git submodule
-
-    ````
-    $ cd MyXcodeProjectFolder
-    $ git submodule add https://github.com/magicalpanda/MagicalRecord.git Vendor/MagicalRecord
-    $ git commit -m "Add MagicalRecord submodule"
-    ````
-2. Drag `Vendor/MagicalRecord/MagicalRecord` into your Xcode project, and ensure that you add it to the targets that you wish to use it with.
-3. You should now be able to add `#import "MagicalRecord.h"` to any of your target's source files and begin using MagicalRecord!
-
-> **Note** Please be aware that if you've set Xcode's **Link Frameworks Automatically** to **No** then you may need to add the CoreData.framework to your project on iOS, as UIKit does not include Core Data by default. On OS X, Cocoa includes Core Data.
-
 # Shorthand Category Methods
 
 By default, all of the category methods that MagicalRecord provides are prefixed with `MR_`. This is inline with [Apple's recommendation not to create unadorned category methods to avoid naming clashes](https://developer.apple.com/library/mac/documentation/cocoa/conceptual/ProgrammingWithObjectiveC/CustomizingExistingClasses/CustomizingExistingClasses.html#//apple_ref/doc/uid/TP40011210-CH6-SW4).
