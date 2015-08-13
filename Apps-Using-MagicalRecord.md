@@ -44,5 +44,6 @@ The following apps use MagicalRecord to tame Core Data.
 * [وصفة (Wasfapp)](https://itunes.apple.com/us/app/wsft/id662474036?mt=8)
 * [Week Planner for kids](http://itunes.apple.com/app/week-planner-for-kids/id503098746?mt=8) - iPad week planner for toddlers and pre-schoolers
 * [YUPPIU](https://itunes.apple.com/app/yu-yuppiu/id807123201) - Social Networking
+* [正点闹钟](ZDClock)(https://itunes.apple.com/cn/app/zheng-dian-nao-zhong-ri-li/id484474209?mt=8) - Manage your life.
 
 Feel free to add the names of any of your own apps use MagicalRecord, along with a link to the app's site (or the App Store) and a brief description.
