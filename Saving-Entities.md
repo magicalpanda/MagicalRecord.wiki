@@ -1,6 +1,6 @@
 ## When should I save?
 
-In general, your app should save to it's persistent store(s) when data changes. Some applications choose to save on application termination, however this shouldn't be necessary in most circumstances — in fact, **if you're only saving when your app terminates, you're risking data loss**! What happens if your app crashes? The user will lose all the changes they've made — that's a terrible experience, and easily avoided.
+In general, your app should save to its persistent store(s) when data changes. Some applications choose to save on application termination; however, this shouldn't be necessary in most circumstances. In fact, **if you're only saving when your app terminates, you're risking data loss**! What happens if your app crashes? The user will lose all the changes they've made. That's a terrible experience, and easily avoided.
 
 If you find that saving is taking a long time, there are a couple of things you should consider doing:
 
@@ -17,7 +17,7 @@ If you find that saving is taking a long time, there are a couple of things you 
 	}];
 	````
 
-2. **Break the task down into smaller saves**: tasks like importing large amounts of data should always be broken down into smaller chunks. There's no one-size-fits all rule for how much data you should be saving in one go, so you'll need to measure your application's performance using a tool like Apple's Instruments and tune appropriately.
+2. **Break the task down into smaller saves**: Tasks like importing large amounts of data should always be broken down into smaller chunks. There's no one-size-fits all rule for how much data you should be saving in one go, so you'll need to measure your application's performance using a tool like Apple's Instruments and tune appropriately.
 
 
 ## Handling Long-running Saves
@@ -74,7 +74,7 @@ As with the iOS approach, be sure to [read the documentation on NSProcessInfo](h
 
 ### Context For Current Thread Deprecation
 
-In earlier releases of MagicalRecord, we provided methods to retrieve the managed object context for the thread that the method was called on. Unfortunately, **it's not possible to return the context for the currently executing thread in a reliable manner** anymore. Grand Central Dispatch (GCD) makes no guarantees that a queue will be executed on a single thread, and our approach was based upon the older NSThread API while CoreData has transitioned to use GCD. For more details, please see Saul's post "[Why contextForCurrentThread Doesn't Work in MagicalRecord](http://saulmora.com/2013/09/15/why-contextforcurrentthread-doesn-t-work-in-magicalrecord/)".
+In earlier releases of MagicalRecord, we provided methods to retrieve the managed object context for the thread that the method was called on. Unfortunately, **it's not possible to return the context for the currently executing thread in a reliable manner** anymore. Grand Central Dispatch (GCD) makes no guarantees that a queue will be executed on a single thread. Our approach was based upon the older NSThread API, and CoreData has transitioned to using GCD. For more details, please see Saul's post "[Why contextForCurrentThread Doesn't Work in MagicalRecord](http://saulmora.com/2013/09/15/why-contextforcurrentthread-doesn-t-work-in-magicalrecord/)".
 
 In MagicalRecord 2.3.0, we continue to use `+MR_contextForCurrentThread` internally in a few places to maintain compatibility with older releases. These methods are deprecated, and you will be warned if you use them.
 
@@ -106,7 +106,7 @@ You should now use:
 
 In MagicalRecord 2.2, the APIs for saving were revised to behave more consistently, and also to follow naming patterns present in Core Data. Extensive work has gone into adding automated tests that ensure the save methods (both new and deprecated) continue to work as expected through future updates.
 
-`MR_save` has been temporarily restored to it's original state of running synchronously on the current thread, and saving to the persistent store. However, the __`MR_save` method is marked as deprecated and will be removed in the next major release of MagicalRecord (version 3.0)__. You should use `MR_saveToPersistentStoreAndWait` if you want the same behaviour in future versions of the library.
+`MR_save` has been temporarily restored to its original state of running synchronously on the current thread and saving to the persistent store. However, the __`MR_save` method is marked as deprecated and will be removed in the next major release of MagicalRecord (version 3.0)__. You should use `MR_saveToPersistentStoreAndWait` if you want the same behaviour in future versions of the library.
 
 ### New Methods
 The following methods have been added:
@@ -127,7 +127,7 @@ The following methods have been added:
 
 ### Deprecations
 
-The following methods have been deprecated in favour of newer alternatives, and will be removed in MagicalRecord 3.0:
+The following methods have been deprecated in favour of newer alternatives and will be removed in MagicalRecord 3.0:
 
 #### NSManagedObjectContext+MagicalSaves
 - `- (void) MR_save;`
