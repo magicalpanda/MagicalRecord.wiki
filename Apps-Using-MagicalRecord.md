@@ -17,7 +17,6 @@ The following apps use MagicalRecord to tame Core Data.
 * [Grocery Genius](http://ferociousapps.com/a/grocery) - Grocery list, trip planner, and money saver
 * [iComics](http://icomics.co/app) - DRM-free comic book reader for iOS.
 * [Image2Talk](http://image2talkapp.com/) - Functional communication app using real images.
-* [InDigestion](http://indigestionapp.com) - Protein info, peptide mapping and more foro iOS.
 * [InboxRuler](www.inboxruler.com) - Manage your inbox with automated rules running in the background all from your iPhone
 * [iPaganini](https://itunes.apple.com/en/app/ipaganini/id586053174?mt=8) - Cool iPhone app for sharing and reckoning expenses with your friends in trips, events..
 * [Keep Mail](http://itunes.apple.com/en/app/id517907004?mt=8)
