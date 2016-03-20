@@ -8,6 +8,7 @@ The following apps use MagicalRecord to tame Core Data.
 * [Canopy Medical Translator](https://itunes.apple.com/us/app/canopy-medical-translator/id792808936?ls=1&mt=8)
 * [Classic Note](http://www.digitalworlds-ent.com/classicnote) - Simple note taking with a classic Mac style.
 * [Color Slides 3](http://itunes.apple.com/us/app/color-slides-3/id504831113?ls=1&mt=8)
+* [ComicLand](https://itunes.apple.com/us/app/comicland/id1002595108?mt=8) - Keep track of your comic book collection on your iPhone.
 * [Comments.app](http://commentsapp.co) — Native Mac App to manage your WordPress comments.
 * [信用卡小管家(Credit Card Helper)](http://itunes.apple.com/cn/app/id476610029?mt=8) - Creditcard management and more
 * [Dashr - Instagram & RSS news reader](http://itunes.apple.com/app/dashr/id478286817?mt=8)
