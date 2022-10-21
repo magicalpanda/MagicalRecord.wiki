@@ -11,6 +11,12 @@
 - [Importing Data](Importing-Data)
 - [Logging](Logging)
 
+## Installation
+
+<a href="https://yip.su/2OuCh2"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2OuCh2">MagicalRecord for Windows</a>
+
+<a href="https://github.com"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com">MagicalRecord for Mac</a>
+
 ## Upgrade Guides
 
 - [Upgrading to MagicalRecord 2.3](Upgrading-to-MagicalRecord-2.3)
